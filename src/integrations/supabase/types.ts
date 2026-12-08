@@ -22,6 +22,7 @@ export type Database = {
           id: string
           source: string
         }
+        ComputedFields: never
         Insert: {
           character_name?: string | null
           created_at?: string
